@@ -1,13 +1,53 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { Helmet } from "react-helmet-async";
+import ParticleBackground from "@/components/ParticleBackground";
+import Navbar from "@/components/Navbar";
+import HeroSlider from "@/components/HeroSlider";
+import AboutSection from "@/components/AboutSection";
+import ServicesSection from "@/components/ServicesSection";
+import ProjectsSection from "@/components/ProjectsSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import WhyChooseUsSection from "@/components/WhyChooseUsSection";
+import ContactSection from "@/components/ContactSection";
+import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
+    <>
+      <Helmet>
+        <title>Webora Technology Solution | Digitalizing the World</title>
+        <meta
+          name="description"
+          content="Webora Technology Solution - Premium digital services including QR-based menu systems, business websites, branding, custom software, and IT consultancy. Transform your business today."
+        />
+        <meta
+          name="keywords"
+          content="digital menu, QR code menu, web development, branding, software development, IT consultancy, Ethiopia tech company"
+        />
+        <link rel="canonical" href="https://webora.tech" />
+      </Helmet>
+
+      <div className="relative min-h-screen bg-background overflow-x-hidden">
+        {/* Animated Particle Background */}
+        <ParticleBackground />
+
+        {/* Navigation */}
+        <Navbar />
+
+        {/* Main Content */}
+        <main>
+          <HeroSlider />
+          <AboutSection />
+          <ServicesSection />
+          <ProjectsSection />
+          <TestimonialsSection />
+          <WhyChooseUsSection />
+          <ContactSection />
+        </main>
+
+        {/* Footer */}
+        <Footer />
       </div>
-    </div>
+    </>
   );
 };
 
