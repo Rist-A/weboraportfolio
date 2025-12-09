@@ -1,5 +1,8 @@
 import { Target, Eye, Heart, Users } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
+const AboutSection = () => {
+    const { t } = useLanguage();
 const values = [
   {
     icon: Target,
@@ -24,7 +27,7 @@ const team = [
   { name: "Design Team", role: "Creative Innovators", description: "designers creating premium experiences" },
 ];
 
-const AboutSection = () => {
+
   return (
     <section id="about" className="section-padding relative overflow-hidden">
       {/* Background Elements */}
