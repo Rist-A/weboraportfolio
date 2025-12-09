@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ["Inter", "system-ui", "sans-serif"],
-        display: ["Playfair Display", "Georgia", "serif"],
+        sans: ["Cormorant Garamond", "Georgia", "serif"],
+        display: ["Cinzel", "Georgia", "serif"],
       },
       colors: {
         border: "hsl(var(--border))",
