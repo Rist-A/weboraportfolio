@@ -8,7 +8,7 @@ import qrLuxuryStand from "@/assets/qr-luxury-stand.jpg";
 const projects = [
   {
     id: 2,
-    title: "Crystal Mica Stand",
+    title: "Mica Stand",
     category: "Digital Menu System",
     description: "Mica QR code stand with elegant LED base illumination for premium dining.",
     image: qrMica,
