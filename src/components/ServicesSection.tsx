@@ -16,9 +16,9 @@ const services = [
   },
   {
     icon: Palette,
-    title: "Branding & Digital Solutions",
-    description: "Complete brand identity packages that establish your unique market presence and digital footprint.",
-    features: ["Logo Design", "Brand Guidelines", "Marketing Materials"],
+    title: "UI/UX Design & Prototyping",
+    description: "Modern, user-centered interface designs that enhance usability and deliver seamless digital experiences.",
+    features: ["Wireframes & Mockups", "Interactive Prototypes", "User-Centered Design"],
   },
   {
     icon: Code,
@@ -39,6 +39,7 @@ const services = [
     features: ["AI Integration", "Automation", "Future-Ready"],
   },
 ];
+
 
 const ServicesSection = () => {
   return (

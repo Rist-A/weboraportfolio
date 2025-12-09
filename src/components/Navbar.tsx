@@ -1,13 +1,14 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logo from "@/assets/logo.png"
 
 const navLinks = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
   { name: "Services", href: "#services" },
   { name: "Projects", href: "#projects" },
-  { name: "Testimonials", href: "#testimonials" },
+  // { name: "Testimonials", href: "#testimonials" },
   { name: "Contact", href: "#contact" },
 ];
 
@@ -34,14 +35,19 @@ const Navbar = () => {
       <div className="container mx-auto px-4 md:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <a href="#home" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center font-display font-bold text-primary-foreground text-xl transition-all duration-300 group-hover:shadow-[0_0_30px_hsl(43_74%_49%/0.5)]">
-              W
-            </div>
-            <span className="font-display text-xl font-semibold text-gradient-gold">
+         <a href="#home" className="flex items-center gap-2 group">
+             <div className="w-10 h-10 rounded-sm flex items-center justify-center overflow-hidden font-display font-bold text-primary-foreground text-xl transition-all duration-300 group-hover:shadow-[0_0_30px_hsl(43_74%_49%/0.5)]">
+              <img
+                src={logo}
+                alt="Logo"
+               className="w-full h-full object-contain" // <-- this makes it fit
+               />
+               
+         </div>
+            <span className="font-display text-lg font-semibold text-gradient-gold">
               Webora
             </span>
-          </a>
+        </a>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
@@ -49,7 +55,7 @@ const Navbar = () => {
               <a
                 key={link.name}
                 href={link.href}
-                className="relative text-sm font-medium text-muted-foreground hover:text-primary transition-colors duration-300 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full"
+                className="relative text-md font-medium text-muted-foreground hover:text-primary transition-colors duration-300 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full"
               >
                 {link.name}
               </a>
@@ -58,7 +64,7 @@ const Navbar = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Button variant="gold" size="lg" asChild>
+            <Button variant="gold" size="default" asChild>
               <a href="#contact">Get Started</a>
             </Button>
           </div>

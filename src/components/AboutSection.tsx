@@ -4,7 +4,7 @@ const values = [
   {
     icon: Target,
     title: "Mission",
-    description: "To empower businesses worldwide through innovative digital solutions that transform operations, enhance customer experiences, and drive sustainable growth.",
+    description: "To empower businesses through innovative digital solutions that transform operations, enhance customer experiences, and drive sustainable growth.",
   },
   {
     icon: Eye,
@@ -19,9 +19,9 @@ const values = [
 ];
 
 const team = [
-  { name: "Leadership Team", role: "Visionary Founders", description: "Expert technologists with 10+ years of industry experience" },
-  { name: "Development Team", role: "Technical Excellence", description: "Skilled engineers crafting cutting-edge solutions" },
-  { name: "Design Team", role: "Creative Innovators", description: "Award-winning designers creating premium experiences" },
+  { name: "Leadership Team", role: "Visionary Founders", description: "Expert technologists with industry experience" },
+  { name: "Development Team", role: "Technical Excellence", description: "Skilled professionals crafting cutting-edge solutions" },
+  { name: "Design Team", role: "Creative Innovators", description: "designers creating premium experiences" },
 ];
 
 const AboutSection = () => {
@@ -102,7 +102,7 @@ const AboutSection = () => {
         </div>
 
         {/* Stats */}
-        <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8">
+        {/* <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8">
           {[
             { value: "50+", label: "Projects Completed" },
             { value: "30+", label: "Happy Clients" },
@@ -116,7 +116,7 @@ const AboutSection = () => {
               <p className="text-muted-foreground text-sm">{stat.label}</p>
             </div>
           ))}
-        </div>
+        </div> */}
       </div>
     </section>
   );

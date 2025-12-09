@@ -35,7 +35,7 @@ const HeroSlider = () => {
       handleNextSlide();
     }, 6000);
     return () => clearInterval(timer);
-  }, [currentSlide]);
+  }, []);
 
   const handleNextSlide = () => {
     if (isAnimating) return;
@@ -98,7 +98,7 @@ const HeroSlider = () => {
 
             {/* Main Tagline */}
             <h1
-              className={`font-display text-5xl md:text-7xl lg:text-8xl font-bold mb-6 transition-all duration-700 ${
+              className={`font-display text-3xl md:text-5xl lg:text-6xl font-bold mb-6 transition-all duration-700 ${
                 isAnimating ? "opacity-0 translate-y-8" : "opacity-100 translate-y-0"
               }`}
               style={{ transitionDelay: "400ms" }}
@@ -108,7 +108,7 @@ const HeroSlider = () => {
 
             {/* Subtitle */}
             <p
-              className={`text-lg md:text-xl text-muted-foreground max-w-xl mb-8 transition-all duration-700 ${
+              className={`text-md md:text-lg text-muted-foreground max-w-xl mb-8 transition-all duration-700 ${
                 isAnimating ? "opacity-0 translate-y-8" : "opacity-100 translate-y-0"
               }`}
               style={{ transitionDelay: "600ms" }}
@@ -123,10 +123,10 @@ const HeroSlider = () => {
               }`}
               style={{ transitionDelay: "800ms" }}
             >
-              <Button variant="hero" size="xl" asChild>
+              <Button variant="hero" size="lg" asChild>
                 <a href="#contact">Start Your Project</a>
               </Button>
-              <Button variant="outline" size="xl" asChild>
+              <Button variant="outline" size="lg" asChild>
                 <a href="#services">Explore Services</a>
               </Button>
             </div>

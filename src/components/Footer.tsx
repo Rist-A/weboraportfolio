@@ -1,4 +1,5 @@
-import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
+import { Facebook, Instagram, Linkedin, Twitter ,Send } from "lucide-react";
+import logo from "@/assets/logo.png"
 
 const footerLinks = {
   company: [
@@ -10,16 +11,14 @@ const footerLinks = {
   services: [
     { name: "Digital Menu Systems", href: "#services" },
     { name: "Web Development", href: "#services" },
-    { name: "Branding Solutions", href: "#services" },
+    { name: "UI/UX Design", href: "#services" },
     { name: "IT Consultancy", href: "#services" },
   ],
 };
 
 const socialLinks = [
-  { icon: Facebook, href: "#", label: "Facebook" },
-  { icon: Instagram, href: "#", label: "Instagram" },
-  { icon: Twitter, href: "#", label: "Twitter" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
+  { icon: Send, href: "https://t.me/rist_621", label: "Teleram" },
+ 
 ];
 
 const Footer = () => {
@@ -35,8 +34,8 @@ const Footer = () => {
           {/* Brand Column */}
           <div className="lg:col-span-2">
             <a href="#home" className="flex items-center gap-2 mb-6">
-              <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center font-display font-bold text-primary-foreground text-xl">
-                W
+              <div className="w-10 h-10 rounded-lg  flex items-center justify-center font-display font-bold text-primary-foreground text-xl">
+                <img src={logo} alt="" />
               </div>
               <span className="font-display text-xl font-semibold text-gradient-gold">
                 Webora Technology Solution

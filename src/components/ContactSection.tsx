@@ -144,7 +144,7 @@ const ContactSection = () => {
                   onChange={handleChange}
                   required
                   className="w-full px-4 py-3 rounded-lg border border-primary/20 bg-background/50 text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/50 transition-all duration-300"
-                  placeholder="John Doe"
+                  placeholder="Write your name here"
                 />
               </div>
 
@@ -164,7 +164,7 @@ const ContactSection = () => {
                   onChange={handleChange}
                   required
                   className="w-full px-4 py-3 rounded-lg border border-primary/20 bg-background/50 text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/50 transition-all duration-300"
-                  placeholder="john@example.com"
+                  placeholder="Write your email here"
                 />
               </div>
 
@@ -184,7 +184,7 @@ const ContactSection = () => {
                   required
                   rows={5}
                   className="w-full px-4 py-3 rounded-lg border border-primary/20 bg-background/50 text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/50 transition-all duration-300 resize-none"
-                  placeholder="Tell us about your project..."
+                  placeholder="Tell us about your company..."
                 />
               </div>
 

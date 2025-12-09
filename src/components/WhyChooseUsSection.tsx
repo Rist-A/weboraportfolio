@@ -95,7 +95,7 @@ const WhyChooseUsSection = () => {
           </p>
           <a
             href="#contact"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-primary-foreground font-bold tracking-wide uppercase hover:from-gold-400 hover:to-gold-500 hover:shadow-[0_0_50px_hsl(43_74%_49%/0.6)] transition-all duration-500"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-sm bg-gradient-to-r from-gold-500 to-gold-600 text-primary-foreground font-bold tracking-wide uppercase hover:from-gold-400 hover:to-gold-500 hover:shadow-[0_0_50px_hsl(43_74%_49%/0.6)] transition-all duration-500"
           >
             Get Started Today
           </a>
