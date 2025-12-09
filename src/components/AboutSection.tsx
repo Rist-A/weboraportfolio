@@ -1,8 +1,8 @@
 import { Target, Eye, Heart, Users } from "lucide-react";
-import { useLanguage } from "@/contexts/LanguageContext";
+
 
 const AboutSection = () => {
-    const { t } = useLanguage();
+ 
 const values = [
   {
     icon: Target,
